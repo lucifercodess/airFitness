@@ -1,0 +1,18 @@
+.about-strip {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 1rem;
+  text-align: center;
+}
+
+.about-strip__text {
+  margin: 0;
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.about-strip__text strong {
+  color: var(--text);
+  font-weight: 700;
+}
